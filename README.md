@@ -2,7 +2,7 @@
 
 Дипломный проект РУДН, 2026: физический прототип с дифференциальным приводом, лидаром и камерой. **Мой вклад:** спроектировал корпус, собрал робота, написал прошивку Arduino Uno и модуль связи с Raspberry Pi 3, испытал прототип в лабиринте.
 
-<img src="docs/images/prototype-in-maze.jpg" width="49%" alt="Физический прототип на испытаниях в лабиринте"> <img src="docs/images/robot-cad.jpg" width="49%" alt="Трёхмерная модель корпуса">
+<img src="docs/images/prototype-object-test.jpg" width="49%" alt="Собранный робот на проверке обнаружения объекта"> <img src="docs/images/robot-cad.jpg" width="49%" alt="Трёхмерная модель корпуса">
 
 | Материал | Что внутри |
 | --- | --- |
@@ -10,6 +10,7 @@
 | [Прошивка Arduino Uno](firmware/motor_controller/motor_controller.ino) | Приём команд по SPI и управление двумя двигателями через PWM |
 | [Модуль Raspberry Pi](SPIMoveTest.py) | Формирование пакетов для контроллера двигателей |
 | [Эксперимент с лидаром](main_copy.py) | Обработка измерений и управление движением |
+| [Испытания в лабиринте](docs/images/prototype-in-maze.jpg) | Фото с проверки физического прототипа |
 | [Моделирование](docs/images/coppeliasim-maze.jpg) | Кадр из CoppeliaSim; файл сцены не опубликован |
 
 ### От команды до движения
